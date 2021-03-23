@@ -38,3 +38,12 @@ And you will see you pass all the tests
 ![](https://i.imgur.com/IodjBq1.png)
 
 All now ready to push your commit.
+
+-------------------------
+
+The other part is `pytest`. When using it, you will run through our unittest to make sure our code is working.
+Before do the pull request, please run:
+```
+pytest
+```
+and make sure it passed all the test.
